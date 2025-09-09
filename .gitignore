@@ -1,0 +1,13 @@
+# Pasta de configurações do Visual Studio
+.vs/
+
+# Pastas de compilação
+[Bb]in/
+[Oo]bj/
+
+# Arquivos gerados pelo usuário
+*.user
+*.suo
+
+# Rider
+.idea/
